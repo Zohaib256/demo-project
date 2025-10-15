@@ -1,2 +1,4 @@
 # demo-project
-My first project on github (Only demo)
+This is My first repository on github (Only for demo)
+<br>
+Author : Muhammad Zohaib Ashraf
